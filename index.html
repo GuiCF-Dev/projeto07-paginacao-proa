@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Exemplo de paginação com Neumorphism">
+    <meta name="keywords" content="Neumorphism, Paginação, CSS, HTML, jQuery">
+    <meta name="author" content="Guilherme Costa Figueiredo">
+    <title>Neumorphism Pagination</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+      <div class="container">
+         <ul class="pagination">
+            <li><a href="#">Anterior</a></li>
+            <li><a href="#">1</a></li>
+            <li><a href="#">2</a></li>
+            <li><a href="#">3</a></li>
+            <li><a href="#">4</a></li>
+            <li><a href="#">5</a></li>
+            <li><a href="#">6</a></li>
+            <li><a href="#">7</a></li>
+            <li><a href="#">8</a></li>
+            <li><a href="#">Proximo</a></li>
+         </ul>
+      </div>
+      <script>
+         $("li").click(function(){
+           $(this).addClass("active").siblings().removeClass("active");
+         });
+      </script>
+</body>
+</html>
